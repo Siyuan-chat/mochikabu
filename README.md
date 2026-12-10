@@ -196,6 +196,4 @@ python scripts/analyze.py --config examples/config.example.json --holdings examp
 python ~/.agents/skills/mochikabu/scripts/review_contribution.py case.json --final --output decision.replay.json
 ```
 
-**実行例（JX金属、5016、2026年11月16日）**　終値2,305.50円に対し、連結DCFの評価範囲は1株0～1,971.47円でした。磯原のInP基板製造設備1件（180.1億円）を明示的に計上し、2030年8月の完成予定を稼働時期の目安にしています。下限は弱気ケースの株主価値に適用するモデル上のゼロ下限です。連結範囲の変更が過去の利益率に影響しており、この幅は前提に応じた試算です。同業PERは比較条件を満たす企業を確認できず、算出していません。
-
-月額12,000円、賞与拠出なし、奨励金10%、自社株比率5%、資金余力ありという仮定では、奨励金込みの自己負担は1株2,095.91円で評価上限を超えます。この条件での判断は、制度上選択できれば月額8,000円への減額です。[再計算用の入力](examples/jx-5016-20261116/case.json)・[設備計画（有価証券報告書）](https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YINW.pdf)
+**架空データで試す。** 上のオフライン実行例では、同梱の架空データで DCF と拠出額別の試算を確認できます。`examples/config.example.json` の `wacc` を 8% から 9% に変え、ほかの前提をそろえたまま再実行すると、割引率が 1 株当たりの評価にどう影響するかを確認できます。この例では公開資料の取得は行いません。

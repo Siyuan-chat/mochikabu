@@ -141,9 +141,7 @@ To reproduce a past decision after installation, reuse the saved `case.json` and
 python ~/.agents/skills/mochikabu/scripts/review_contribution.py case.json --final --output decision.replay.json
 ```
 
-**Example run (JX Advanced Metals, 5016, 2026-11-16).** The stock closed at ¥2,305.50. The consolidated DCF produced ¥0–¥1,971.47 per share. It explicitly models one ¥18.01 billion Isohara InP equipment project, using planned completion in August 2030 as a proxy for commissioning. The weak scenario reached the model’s zero equity floor. Changes in consolidation affect the historical margins used in this sensitivity range. No peer P/E was available under the comparison criteria.
-
-Assuming a ¥12,000 monthly contribution, no bonus payments, a 10% incentive, 5% employer-stock exposure and sufficient cash, the effective cost was ¥2,095.91 per share, above the DCF range. The script selected ¥8,000 per month if the plan offers that election. [Replay inputs](examples/jx-5016-20261116/case.json) · [Equipment plan in the annual filing](https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YINW.pdf)
+**Try it with fictional data.** The offline command below uses the included fictional inputs to run a DCF and compare contribution scenarios. Change `wacc` in `examples/config.example.json` from 8% to 9%, keep the other inputs fixed, and rerun to see how the discount rate affects the per-share valuation. This example does not fetch public filings.
 
 ## Data collection and offline scenario tools
 
